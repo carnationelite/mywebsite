@@ -1,0 +1,134 @@
+{
+  "slug": "auto-repair-dallas",
+  "path": "/services/auto-repair-dallas.html",
+  "title": "Auto Repair Dallas, TX | Carnation Elite Auto Repair",
+  "description": "Need a mechanic in Dallas? Carnation Elite provides auto repair, engine diagnostics, brake repair and more. Call (214) 597-4922 to schedule.",
+  "og_title": "Auto Repair Dallas, TX | Carnation Elite Auto Repair",
+  "og_image": "https://carnationelite.com/assets/images/blog/carnation-elite-auto-repair-shop-dallas.webp",
+  "og_image_alt": "CarNation Elite auto repair shop at 13610 Floyd Circle in Dallas, TX",
+  "breadcrumb": "Auto Repair Dallas",
+  "service_name": "General auto repair",
+  "service_description": "Diagnostics and mechanical repair for foreign and domestic vehicles in Dallas, TX: check engine light, engine, brakes, suspension and steering, electrical, cooling and AC.",
+
+  "hero": {
+    "h1": "Professional Auto Repair in Dallas, TX",
+    "sub": "A local, independent auto repair shop near Richardson and North Dallas. Professional diagnostics, mechanical repairs and a written estimate before any work begins.",
+    "offer": "Diagnostic: $89 when booked online, $120 otherwise.",
+    "chips": [
+      "4.8 on Google",
+      "12-month / 12,000-mile warranty",
+      "Price match + beat",
+      "Open Mon–Sat 9am–6pm"
+    ]
+  },
+
+  "problems": {
+    "h2": "What's Going On With Your Car?",
+    "intro": "Pick the closest match. Each one goes to the page that explains the problem and what we do about it.",
+    "items": [
+      {"label": "Check engine light is on", "href": "check-engine-light-dallas.html"},
+      {"label": "Shaking, rough idle or misfiring", "href": "engine-diagnostics-repair-dallas.html"},
+      {"label": "Brakes squeaking or grinding", "href": "brake-repair-service-dallas.html"},
+      {"label": "Won't start", "href": "electrical-repair-dallas.html"},
+      {"label": "Engine overheating", "href": "car-overheating-repair-dallas.html"},
+      {"label": "Coolant or oil leaks", "href": "engine-diagnostics-repair-dallas.html"},
+      {"label": "Suspension noises or rough ride", "href": "steering-suspension-repair-dallas.html"},
+      {"label": "Electrical problems", "href": "electrical-repair-dallas.html"},
+      {"label": "AC or heater not working", "href": "ac-heat-repair-dallas.html"}
+    ]
+  },
+
+  "services": {
+    "h2": "Auto Repair Services in Dallas",
+    "intro": "Mechanical repair and diagnostics for foreign and domestic vehicles. Not sure which one you need? Call and describe the problem.",
+    "items": [
+      {"label": "Check engine light diagnostics", "text": "Scan, live data and a clear explanation.", "href": "check-engine-light-dallas.html"},
+      {"label": "Engine repair", "text": "Misfires, leaks, rough running and drivability.", "href": "engine-diagnostics-repair-dallas.html"},
+      {"label": "Brake repair", "text": "Pads, rotors and brake system checks.", "href": "brake-repair-service-dallas.html"},
+      {"label": "Suspension and steering", "text": "Noises, pulling, worn parts.", "href": "steering-suspension-repair-dallas.html"},
+      {"label": "Automotive electrical diagnostics", "text": "Module-level testing for hard-to-trace faults.", "href": "electrical-repair-dallas.html"},
+      {"label": "Cooling system repair", "text": "Overheating, leaks and cooling system testing.", "href": "car-overheating-repair-dallas.html"},
+      {"label": "Radiator and water pump replacement", "text": "Cooling parts replaced after testing.", "href": "car-overheating-repair-dallas.html"},
+      {"label": "Starter and alternator replacement", "text": "No-start and charging problems.", "href": "electrical-repair-dallas.html"},
+      {"label": "AC and heating repair", "text": "Weak cooling, no heat, A/C diagnosis.", "href": "ac-heat-repair-dallas.html"},
+      {"label": "Timing belt and timing chain repair", "text": "Call to confirm your vehicle.", "href": "engine-diagnostics-repair-dallas.html"},
+      {"label": "Wheel bearings and CV axles", "text": "Humming, clicking and vibration.", "href": "steering-suspension-repair-dallas.html"},
+      {"label": "General mechanical repairs", "text": "See all our service pages.", "href": "../services.html"}
+    ]
+  },
+
+  "why": {
+    "h2": "Why Dallas Drivers Choose Carnation Elite",
+    "items": [
+      {"h": "Independent and local", "p": "Your car is worked on by our technicians, Rico and Sam, at our shop on Floyd Circle in Dallas."},
+      {"h": "Diagnose first, then quote", "p": "We find the cause before recommending repairs. The diagnostic price is published: $89 booked online, $120 otherwise."},
+      {"h": "Written estimate before work", "p": "You see the price and approve the repair before we start."},
+      {"h": "Foreign and domestic", "p": "We repair European, Asian and American vehicles, including hybrids and EVs."},
+      {"h": "A second opinion on dealer quotes", "p": "Bring us a dealership quote. We review it for free, with no diagnostic charge, and give you our own quote after seeing the car."},
+      {"h": "Warranty and price match", "p": "Repairs carry a 12-month / 12,000-mile parts and labor warranty. We match or beat written quotes."}
+    ],
+    "image": {
+      "src_1x": "../assets/images/blog/carnation-elite-auto-repair-shop-dallas-768w.webp",
+      "src_2x": "../assets/images/blog/carnation-elite-auto-repair-shop-dallas.webp",
+      "alt": "CarNation Elite auto repair shop at 13610 Floyd Circle in Dallas, TX",
+      "width": 768,
+      "height": 512
+    }
+  },
+
+  "reviews": {
+    "h2": "What Customers Say on Google",
+    "link_text": "Read all our reviews on Google",
+    "link": "https://www.google.com/maps?cid=6315424718849088300",
+    "items": [
+      {"name": "Arctic Tech", "text": "Now car starts and drives perfectly. These guys really know what they’re doing."},
+      {"name": "siddhant wagulde", "text": "They walked me through the exact issues with my car with complete clarity, making sure I understood what needed to be done before any work started. Honest, straightforward, and incredibly helpful customer service."},
+      {"name": "Vick Cruz", "text": "They were professional, honest, and took the time to explain everything clearly. It’s hard to find a shop you can trust, but they made the whole process easy and stress-free."}
+    ]
+  },
+
+  "process": {
+    "h2": "How Auto Repair Works Here",
+    "steps": [
+      {"h": "Call or book", "p": "Call (214) 597-4922 or book a time online."},
+      {"h": "Bring the car in", "p": "We listen to the problem, then inspect and diagnose the vehicle."},
+      {"h": "Get your estimate", "p": "You receive a written estimate that explains what we found."},
+      {"h": "Approve the repairs", "p": "Nothing is repaired until you say yes."},
+      {"h": "Repair and pickup", "p": "We complete the work and go over it with you when you pick up."}
+    ]
+  },
+
+  "book": {
+    "h2": "Call Us or Book Online",
+    "intro": "Fastest: call the shop. Prefer to pick a time? Choose one below. No account needed.",
+    "calendly": "https://calendly.com/carnationelite/schedule-your-appointment"
+  },
+
+  "location": {
+    "h2": "Visit Our Dallas Auto Repair Shop",
+    "address": "13610 Floyd Circle, Dallas, TX 75243",
+    "near": "Near I-635 (LBJ Freeway) in northeast Dallas, just minutes from Richardson.",
+    "hours": "Monday–Saturday, 9:00 AM–6:00 PM. Closed Sunday.",
+    "areas": "We serve drivers from Dallas, Richardson, Plano, Garland, Addison, Mesquite, Irving and Carrollton.",
+    "directions": "https://www.google.com/maps/dir/?api=1&destination=13610+Floyd+Cir,+Dallas,+TX+75243"
+  },
+
+  "faq": {
+    "h2": "Auto Repair FAQs",
+    "items": [
+      {"q": "How much does an automotive diagnostic cost?", "a": "The diagnostic is $89 when you book online and $120 otherwise. The diagnostic fee is separate from the repair cost. We give you a written estimate before any repair work starts."},
+      {"q": "What types of vehicles do you repair?", "a": "We repair foreign and domestic vehicles, including European, Asian and American makes, hybrids and EVs. See our make-by-make pages or call if you are not sure we work on yours."},
+      {"q": "Do I need an appointment?", "a": "Appointments are recommended so we can set aside time for your car. Call (214) 597-4922 or book online."},
+      {"q": "Can I bring an estimate from another repair shop?", "a": "Yes. We review written estimates for free. If you bring a dealership quote, there is no diagnostic charge for the review. We give our own quote after we see the car."},
+      {"q": "Do you repair check engine light problems?", "a": "Yes. We scan the codes, check live data and test the system to find the cause, then explain the repair options before anything is done."},
+      {"q": "Do you offer brake and suspension repairs?", "a": "Yes. We inspect and repair brakes, suspension and steering, and show you what we find before you approve the work."},
+      {"q": "Do your repairs include a warranty?", "a": "Yes. Repairs carry a 12-month / 12,000-mile parts and labor warranty. Full terms are on our warranty page."},
+      {"q": "Where are you located in Dallas?", "a": "We are at 13610 Floyd Circle, Dallas, TX 75243, near I-635 (LBJ Freeway) in northeast Dallas, close to Richardson. We are open Monday to Saturday, 9 AM to 6 PM."}
+    ]
+  },
+
+  "final": {
+    "h2": "Need Auto Repair in Dallas?",
+    "p": "Call the shop or book a time. We will take it from there."
+  }
+}
