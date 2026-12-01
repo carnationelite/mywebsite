@@ -73,7 +73,8 @@
 
   // header / hero / footer / body, from the nearest matching ancestor.
   function clickLocation(el) {
-    if (el.closest('.main-slider-two, .main-slider, .page-header, .page-hero, .hero, .cne-hero, .banner')) return 'hero';
+    if (el.closest('.lp-bar')) return 'sticky_bar';
+    if (el.closest('.main-slider-two, .main-slider, .page-header, .page-hero, .lp-hero, .hero, .cne-hero, .banner')) return 'hero';
     if (el.closest('header, .main-header, .main-header-two, .main-menu, .main-menu-two, .sticky-header, .mobile-nav__wrapper')) return 'header';
     if (el.closest('footer, .site-footer, .site-footer-two, .mobile-bottom-nav')) return 'footer';
     return 'body';
@@ -171,6 +172,8 @@
     seenBookings[id] = true;
     // Only our own fields are sent — never the invitee's name or email from the payload.
     send('calendly_event_scheduled', { service_name: serviceName() }, id, false);
+    // Google Ads primary conversion; transaction_id de-duplicates repeats.
+    if (typeof window.ceAdsBookingConversion === 'function') window.ceAdsBookingConversion(id);
   });
 
   // ---- forms: fire only when the submission is valid ---------------------------
