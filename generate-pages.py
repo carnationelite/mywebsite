@@ -161,9 +161,7 @@ SERVICES = [
 ]
 
 SPECIALS = [
-    {"title": "Oil Change Special", "price": "$49.99", "detail": "Full synthetic oil change up to 5 qts + new filter. Most cars. Expires end of month.", "badge": "Most Popular"},
     {"title": "Free Multi-Point Inspection", "price": "FREE", "detail": "50-point inspection with any service. Includes brake check, fluid levels, tire depth, and undercarriage report.", "badge": "No Purchase Required"},
-    {"title": "Brake Pad Special", "price": "$30 OFF", "detail": "$30 off front or rear brake pad replacement. Includes rotor inspection. Cannot combine with other offers.", "badge": "Limited Time"},
     {"title": "AC Recharge", "price": "$89.99", "detail": "R-134a or R-1234yf recharge + leak check. Most vehicles. Beat the Dallas heat.", "badge": "Summer Deal"},
     {"title": "New Customer Discount", "price": "10% OFF", "detail": "First-time CarNation Elite customers save 10% on any repair over $100. Mention this offer when booking.", "badge": "First Visit"},
     {"title": "Free Second Opinion", "price": "FREE", "detail": "Got a high dealer quote? Bring it in. We'll re-scan your vehicle and tell you whether the diagnosis holds up. No charge.", "badge": "Always Available"},
@@ -669,9 +667,7 @@ def build_vehicle_page(make):
                     </div>
                     <div style="background:#1a1a2e;border-radius:12px;padding:28px;color:#fff;margin-bottom:28px;">
                         <h3 style="color:#fff;margin-top:0;">Current Specials</h3>
-                        <p style="opacity:.85;">Oil change from <strong style="color:#e8272a;">$49.99</strong></p>
                         <p style="opacity:.85;">Free multi-point inspection with any service</p>
-                        <p style="opacity:.85;">$30 off brake pad replacement</p>
                         <a href="/specials.html" style="color:#e8272a;font-weight:600;">View All Specials →</a>
                     </div>
                     <div style="background:#f8f8f8;border-radius:12px;padding:28px;">
@@ -818,8 +814,8 @@ def build_service_page(svc):
 def build_specials_page():
     canonical = f"{BASE_URL}/specials.html"
     title = "Auto Repair Specials & Deals | CarNation Elite Dallas TX"
-    desc = "Current auto repair specials and deals from CarNation Elite in Dallas, TX. Oil change from $49.99, free multi-point inspection, $30 off brakes, and more. Call (214) 597-4922."
-    keywords = "auto repair deals Dallas, car repair specials Dallas TX, oil change coupon Dallas, brake repair discount Dallas, CarNation Elite specials"
+    desc = "Current specials at CarNation Elite in Dallas: free multi-point inspection with any service, free second opinion and 10% off for new customers."
+    keywords = "auto repair deals Dallas, car repair specials Dallas TX, CarNation Elite specials"
 
     cards = ""
     for s in SPECIALS:
