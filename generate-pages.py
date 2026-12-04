@@ -194,7 +194,8 @@ BLOG_TITLES = {
     "common-chevy-problems.html": "Common Chevy Problems We See in Dallas",
     "common-porsche-problems.html": "Common Porsche Problems We See in Dallas",
     "car-shaking-at-idle-but-smooth-while-driving.html": "Car Shaking at Idle but Smooth While Driving: What Causes It?",
-    "car-shaking-when-accelerating-dallas.html": "Car Shaking When Accelerating? 10 Causes Dallas Drivers Should Know"
+    "car-shaking-when-accelerating-dallas.html": "Car Shaking When Accelerating? 10 Causes Dallas Drivers Should Know",
+    "car-ac-cold-while-driving-warm-at-idle.html": "Car A/C Cold While Driving but Warm at Idle? Common Causes and Fixes"
 }
 
 RELATED_POSTS = {
@@ -211,6 +212,7 @@ RELATED_POSTS = {
     ],
     "ac-heat-repair-dallas.html": [
         "car-ac-blowing-hot-air.html",
+        "car-ac-cold-while-driving-warm-at-idle.html",
         "car-maintenance-schedule-texas-heat.html"
     ],
     "battery-replacement-dallas.html": [
