@@ -5,13 +5,13 @@
  *     session only. No names, emails or phone numbers are stored.
  *  2. "Book" buttons scroll to #book. The Calendly widget loads only when the
  *     visitor asks for times, so it stays off the first page load.
- *  3. Push Google Tag Manager dataLayer events (prefix "ce_"). These do nothing
- *     until the GTM container is switched on in gtm-loader.js. GA4 events are
+ *  3. Push Google Tag Manager dataLayer events (prefix "ce_"). No GTM tag uses
+ *     the click events today. GA4 events are
  *     still sent by ga4-events.js, so GTM must NOT add its own GA4 event tags
  *     for these, or each click would be counted twice.
  *
  *  ce_phone_click, ce_booking_click, ce_directions_click   secondary events
- *  ce_booking_complete                                     fires once per booking
+ *  ce_booking_complete (the booking conversion) is pushed by ga4-events.js only.
  */
 (function () {
   'use strict';
@@ -112,17 +112,5 @@
     f.referrerPolicy = 'no-referrer-when-downgrade';
     mapBox.innerHTML = '';
     mapBox.appendChild(f);
-  });
-
-  // 3. completed booking (inline widget only), once per booking -------------------
-  var seen = {};
-  window.addEventListener('message', function (e) {
-    if (e.origin !== 'https://calendly.com') return;
-    var d = e.data;
-    if (!d || d.event !== 'calendly.event_scheduled') return;
-    var id = (d.payload && d.payload.event && d.payload.event.uri) || ('t' + Math.floor(Date.now() / 5000));
-    if (seen[id]) return;
-    seen[id] = true;
-    push('ce_booking_complete', {});
   });
 })();

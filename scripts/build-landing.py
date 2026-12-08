@@ -108,7 +108,6 @@ def render(cfg):
     add('    <script src="/assets/js/analytics.js"></script>')
     add('    <script src="/assets/js/ga4-events.js" defer></script>')
     add('    <script src="/assets/js/site-nav.js" defer></script>')
-    add('    <script src="/assets/js/gtm-loader.js"></script>')
     add('    <meta charset="UTF-8"/>')
     add('    <meta name="viewport" content="width=device-width,initial-scale=1.0"/>')
     add('    <title>%s</title>' % e(cfg['title']))

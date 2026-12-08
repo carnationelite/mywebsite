@@ -172,8 +172,9 @@
     seenBookings[id] = true;
     // Only our own fields are sent — never the invitee's name or email from the payload.
     send('calendly_event_scheduled', { service_name: serviceName() }, id, false);
-    // Google Ads primary conversion; transaction_id de-duplicates repeats.
-    if (typeof window.ceAdsBookingConversion === 'function') window.ceAdsBookingConversion(id);
+    // Google Ads primary conversion is a GTM tag on this event; booking_id is its
+    // transaction ID, so a repeat of the same booking is not counted twice.
+    (window.dataLayer = window.dataLayer || []).push({ event: 'ce_booking_complete', booking_id: id });
   });
 
   // ---- forms: fire only when the submission is valid ---------------------------
