@@ -45,3 +45,36 @@
   gtm.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-N3S38GB5';
   (document.head || document.documentElement).appendChild(gtm);
 })();
+
+/*
+ * Google's website-call tag swaps the number only in links that show it. Buttons such
+ * as "Call Now" would keep the main number and their calls would not be measured, so
+ * copy the swapped number to every other link that dialled the main number.
+ */
+(function () {
+  'use strict';
+  if (window.__ceTelSync || !window.MutationObserver) return;
+  window.__ceTelSync = true;
+
+  function isMain(href) { return /^1?2145974922$/.test(String(href).replace(/^tel:/i, '').replace(/\D/g, '')); }
+
+  function start() {
+    var links = Array.prototype.filter.call(document.querySelectorAll('a[href^="tel:"]'), function (a) {
+      return isMain(a.getAttribute('href'));
+    });
+    if (!links.length) return;
+    var observer = new MutationObserver(function (changes) {
+      for (var i = 0; i < changes.length; i++) {
+        var href = changes[i].target.getAttribute('href') || '';
+        if (!/^tel:/i.test(href) || isMain(href)) continue;
+        observer.disconnect();
+        links.forEach(function (a) { a.setAttribute('href', href); });
+        return;
+      }
+    });
+    links.forEach(function (a) { observer.observe(a, { attributes: true, attributeFilter: ['href'] }); });
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
+})();
