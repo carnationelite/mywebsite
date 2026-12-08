@@ -101,6 +101,19 @@
 
   if (location.hash === '#book') showCalendly();
 
+  // Map on demand.
+  var mapBox = document.getElementById('lp-map');
+  var mapBtn = document.querySelector('[data-map-open]');
+  if (mapBox && mapBtn) mapBtn.addEventListener('click', function () {
+    var f = document.createElement('iframe');
+    f.src = mapBox.getAttribute('data-src');
+    f.title = 'Map to CarNation Elite, 13610 Floyd Circle, Dallas';
+    f.loading = 'lazy';
+    f.referrerPolicy = 'no-referrer-when-downgrade';
+    mapBox.innerHTML = '';
+    mapBox.appendChild(f);
+  });
+
   // 3. completed booking (inline widget only), once per booking -------------------
   var seen = {};
   window.addEventListener('message', function (e) {

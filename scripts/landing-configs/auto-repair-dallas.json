@@ -53,6 +53,8 @@
       {"label": "AC and heating repair", "text": "Weak cooling, no heat, A/C diagnosis.", "href": "ac-heat-repair-dallas.html"},
       {"label": "Timing belt and timing chain repair", "text": "Call to confirm your vehicle.", "href": "engine-diagnostics-repair-dallas.html"},
       {"label": "Wheel bearings and CV axles", "text": "Humming, clicking and vibration.", "href": "steering-suspension-repair-dallas.html"},
+      {"label": "No-start diagnostics", "text": "Cranks but will not start, or does nothing at all.", "href": "electrical-repair-dallas.html"},
+      {"label": "Foreign and domestic vehicles", "text": "European, Asian and American makes, hybrids and EVs.", "href": "../services.html"},
       {"label": "General mechanical repairs", "text": "See all our service pages.", "href": "../services.html"}
     ]
   },
@@ -110,7 +112,8 @@
     "near": "Near I-635 (LBJ Freeway) in northeast Dallas, just minutes from Richardson.",
     "hours": "Monday–Saturday, 9:00 AM–6:00 PM. Closed Sunday.",
     "areas": "We serve drivers from Dallas, Richardson, Plano, Garland, Addison, Mesquite, Irving and Carrollton.",
-    "directions": "https://www.google.com/maps/dir/?api=1&destination=13610+Floyd+Cir,+Dallas,+TX+75243"
+    "directions": "https://www.google.com/maps/dir/?api=1&destination=13610+Floyd+Cir,+Dallas,+TX+75243",
+    "map_embed": "https://www.google.com/maps?q=13610+Floyd+Circle,+Dallas,+TX+75243&output=embed"
   },
 
   "faq": {

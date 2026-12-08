@@ -213,7 +213,11 @@ def render(cfg):
         % (e(l['h2']), e(l['address']), e(l['near']), e(l['hours']), e(l['areas']), PHONE_TEL, PHONE_TXT, EMAIL, EMAIL))
     add('  <div class="lp-location__btns">%s<a href="%s" class="lp-btn lp-btn--ghost" target="_blank" rel="noopener"><i class="fas fa-location-arrow" aria-hidden="true"></i> Get Directions <span class="lp-vh">(opens in a new tab)</span></a></div>'
         % (call_btn(where='location'), e(l['directions'])))
-    add('</div></div></section>')
+    add('</div>')
+    # Map loads only when asked, so no Google Maps code runs on first load.
+    if l.get('map_embed'):
+        add('  <div class="lp-map" id="lp-map" data-src="%s"><button type="button" class="lp-btn lp-btn--ghost" data-map-open><i class="fas fa-map-marked-alt" aria-hidden="true"></i> Show Map</button></div>' % e(l['map_embed']))
+    add('</div></section>')
 
     # I. FAQ
     f = cfg['faq']
