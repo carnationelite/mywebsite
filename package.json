@@ -4,7 +4,7 @@
   "description": "Simple static marketing website containing pages: `index.html`, `about.html`, `services.html`, `contact.html`, `carsales.html` and supporting assets in `assets/`.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node scripts/check-site.js"
   },
   "repository": {
     "type": "git",
